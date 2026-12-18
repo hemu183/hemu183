@@ -11,7 +11,6 @@
   maintainable code.
 </p>
 
----
 
 <h2>🛠️ Technical Expertise</h2>
 
