@@ -13,45 +13,30 @@
 
 ---
 
-## 🛠️ Technical Expertise
+<h2>🛠️ Technical Expertise</h2>
 
-**Programming Languages**
+<p>
+  <strong>Backend Technologies:</strong> Spring Boot, Spring Framework, Microservices, REST APIs
+</p>
+<p>
+  <strong>Programming Languages:</strong> Java, Python, SQL
+</p>
+<p>
+  <strong>Databases:</strong> MySQL, PostgreSQL, MongoDB
+</p>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<p>
+  <strong>Testing Frameworks:</strong> JUnit, Mockito
+</p>
 
-**Backend Technologies**
+<p>
+  <strong>Tools & Technologies:</strong> Git, Docker, Apache Kafka, CI/CD
+</p>
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-1572B6?style=for-the-badge)
 
-**Databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Testing & Tools**
 
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-
-## 💼 Experience
-
-**Associate Software Engineer — Accenture**  
-*September 2024 – Present*
-
-- Developed Java and Spring Boot backend functionality, including REST APIs and CRUD operations.
-- Implemented input validation and standardized exception handling.
-- Built a Spring Boot code-generation utility to generate common application layers, reducing manual development effort.
-- Wrote unit and integration tests using JUnit and Mockito.
-- Contributed to backend quality improvements and defect resolution.
 
 
 ## 🔗 Connect With Me
