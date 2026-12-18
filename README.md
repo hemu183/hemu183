@@ -1,26 +1,17 @@
-<h1 align="center">Hello, I'm Hemanth Bandaru 👋</h1>
+<h1 align="left">Hi, I'm Hemanth Bandaru 👋</h1>
 
-<p align="center">
-  <strong>Java Backend Developer | Software Engineer</strong><br>
-  Hyderabad, India
+<p align="left">
+  <strong>I work as Software Engineer at Accenture</strong><br>
+  <strong>I hold BTech in Electrical and Electronics from Vignan's Institute of Information Technology <strong>
 </p>
 
-<p align="center">
+<p align="left">
   I build backend applications and RESTful services using Java and Spring Boot.
   I enjoy solving problems, learning backend technologies, and writing reliable,
   maintainable code.
 </p>
 
 ---
-
-## 🚀 About Me
-
-- 💻 Software Engineer with **2+ years of experience** in Java backend development.
-- 🔧 Working with **Java, Spring Boot, REST APIs, and microservices**.
-- 🧪 Experience writing unit and integration tests using **JUnit and Mockito**.
-- 🗄️ Familiar with relational and NoSQL databases.
-- 🧩 Solved **250+ problems on LeetCode** across data structures and algorithms.
-- 📍 Based in Hyderabad, India.
 
 ## 🛠️ Technical Expertise
 
