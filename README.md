@@ -1,8 +1,8 @@
 <h1 align="left">Hi, I'm Hemanth Bandaru 👋</h1>
 
 <p align="left">
-  I work as <strong>Software Engineer<strong> at <strong>Accenture</strong><br>
-  I hold <strong>BTech in Electrical and Electronics <strong>from Vignan's Institute of Information Technology 
+  I work as <strong>Software Engineer</strong> at <strong>Accenture</strong><br>
+  I hold <strong>BTech in Electrical and Electronics </strong>from Vignan's Institute of Information Technology 
 </p>
 
 <p align="left">
