@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Hemanth Bandaru 👋</h1>
+<h1 align="center">Hello, I'm Hemanth Bandaru 👋</h1>
 
 <p align="center">
   <strong>Java Backend Developer | Software Engineer</strong><br>
