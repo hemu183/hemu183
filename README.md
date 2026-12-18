@@ -42,7 +42,7 @@
 ## 🔗 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/hemanth">
+  <a href="https://www.linkedin.com/in/bandaru-hemanth-590381179/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:hemanthbandaru183@gmail.com">
