@@ -1,8 +1,8 @@
 <h1 align="left">Hi, I'm Hemanth Bandaru 👋</h1>
 
 <p align="left">
-  <strong>I work as Software Engineer at Accenture</strong><br>
-  <strong>I hold BTech in Electrical and Electronics from Vignan's Institute of Information Technology <strong>
+  I work as <strong>Software Engineer<strong> at <strong>Accenture</strong><br>
+  I hold <strong>BTech in Electrical and Electronics <strong>from Vignan's Institute of Information Technology 
 </p>
 
 <p align="left">
@@ -53,21 +53,6 @@
 - Wrote unit and integration tests using JUnit and Mockito.
 - Contributed to backend quality improvements and defect resolution.
 
-## 📌 Project
-
-### CampusBite — College Canteen Application
-
-**Technologies:** Java, Spring Boot, MySQL, HTML, CSS, JavaScript
-
-- Developed backend REST APIs to manage students, food items, and orders.
-- Implemented features for menu browsing, online ordering, order tracking, and order history.
-- Designed relational data models using MySQL.
-
-## 📚 Currently Learning
-
-- Data Structures and Algorithms
-- Advanced Java and Spring Boot
-- System Design and Microservices
 
 ## 🔗 Connect With Me
 
